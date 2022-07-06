@@ -3,7 +3,7 @@ from diagrams.k8s.compute import Deployment, Pod, ReplicaSet
 from diagrams.k8s.network import Ingress, Service
 
 
-with Diagram('Service Architecture', filename='ns_cert-manager' ,show=True):
+with Diagram('Service Architecture', filename='ns_cert-manager'):
     net = Ingress('cluster.local')
 
     with Cluster('namespace: cert-manager'):
