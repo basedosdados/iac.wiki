@@ -1,4 +1,4 @@
-Para poder contribuir neste projeto, siga os seguintes passos para a configuração do ambiente de desenvolvimento:
+Caso deseja contribuir neste projeto, siga as sessões desta página para melhor compreensão e configuração do ambiente de desenvolvimento.
 
 Conteúdo:
 - [Requisitos](#requisitos)
@@ -36,63 +36,71 @@ Logo abaixo está a estrutura do projeto em seu primeiro level, estão organizad
 
 ## Procedimentos
 
-Passo a passo para realizar a configuração necessária para a utilização do Terraform:
+<details>
+    <summary>
+        Passo a passo para realizar a configuração necessária para a utilização do Terraform:
+    </summary>
 
-1. Clone o repositório:
+  1. Clone o repositório:
 
-    ```bash
-    git clone https://github.com/basedosdados/iac.git
-    ```
+      ```bash
+      git clone https://github.com/basedosdados/iac.git
+      ```
 
-2. Navegue para o diretório do projeto:
+  2. Navegue para o diretório do projeto:
 
-    ```bash
-    cd iac
-    ```
+      ```bash
+      cd iac
+      ```
 
-3. Adicione a credencial do Terraform dentro do diretório `terraform`.
+  3. Adicione a credencial do Terraform dentro do diretório `terraform`.
 
-4. Note a existencia do arquivo `.env.example` dentro do diretório `terraform`. Faça uma cópia do mesmo para um novo arquivo de nome `.env`, substituindo os valores de acordo com o ambiente de desenvolvimento.
+  4. Note a existencia do arquivo `.env.example` dentro do diretório `terraform`. Faça uma cópia do mesmo para um novo arquivo de nome `.env`, substituindo os valores de acordo com o ambiente de desenvolvimento.
 
-    * Por padrão o ambiente da Base dos Dados carrega as seguintes configurações:
+      * Por padrão o ambiente da Base dos Dados carrega as seguintes configurações:
 
-        ```
-        GOOGLE_APPLICATION_CREDENTIALS=<nome_da_conta_de_serviço_do_terraform.json>
-        TF_VAR_bucket_name=terraform-data-basedosdados-dev
-        TF_VAR_project_id=basedosdados-dev
-        ```
+          ```
+          GOOGLE_APPLICATION_CREDENTIALS=<nome_da_conta_de_serviço_do_terraform.json>
+          TF_VAR_bucket_name=terraform-data-basedosdados-dev
+          TF_VAR_project_id=basedosdados-dev
+          ```
 
-    No caso do desenvolvimento local é criado um container docker que faz uso do arquivo `.env`, baseado na imagem do Terraform. Assim não existe a necessidade de configurar o Terraform em seu ambiente local e controlamos a versão utilizada.
+      No caso do desenvolvimento local é criado um container docker que faz uso do arquivo `.env`, baseado na imagem do Terraform. Assim não existe a necessidade de configurar o Terraform em seu ambiente local e controlamos a versão utilizada.
 
-5. Execute `make docker-up` para criar o container docker e validar as configurações.
+  5. Execute `make docker-up` para criar o container docker e validar as configurações.
 
-    O alias em questão executa o comando `docker-compose up`.
+      O alias em questão executa o comando `docker-compose up`.
 
-    Este e outros alias estão contidos no arquivo `Makefile` e podem ser executados através do comando `make <alias>`. Consulte o arquivo `Makefile` para mais informações.
+      Este e outros alias estão contidos no arquivo `Makefile` e podem ser executados através do comando `make <alias>`. Consulte o arquivo `Makefile` para mais informações.
 
-    Caso a saída seja semelhante ao exemplo abaixo, a configuração foi realizada com sucesso.
+      Caso a saída seja semelhante ao exemplo abaixo, a configuração foi realizada com sucesso.
 
-    ```
-    docker-compose up
-    Creating bdd_terraform ... done
-    Attaching to bdd_terraform
-    bdd_terraform    | Initializing modules...
-    bdd_terraform    |
-    bdd_terraform    | Initializing the backend...
-    bdd_terraform    |
-    bdd_terraform    | Initializing provider plugins...
-    bdd_terraform    | - terraform.io/builtin/terraform is built in to Terraform
-    bdd_terraform    | - Reusing previous version of hashicorp/google from the dependency lock file
-    bdd_terraform    | - Using previously-installed hashicorp/google v3.89.0
-    bdd_terraform    |
-    bdd_terraform    | Terraform has been successfully initialized!
-    bdd_terraform    |
-    bdd_terraform    | You may now begin working with Terraform. Try running "terraform plan" to see
-    bdd_terraform    | any changes that are required for your infrastructure. All Terraform commands
-    bdd_terraform    | should now work.
-    bdd_terraform    |
-    bdd_terraform    | If you ever set or change modules or backend configuration for Terraform,
-    bdd_terraform    | rerun this command to reinitialize your working directory. If you forget, other
-    bdd_terraform    | commands will detect it and remind you to do so if necessary.
-    bdd_terraform exited with code 0
-    ```
+      ```
+      bdd_terraform    | Initializing modules...
+      bdd_terraform    |
+      bdd_terraform    | Initializing the backend...
+      bdd_terraform    |
+      bdd_terraform    | Initializing provider plugins...
+      bdd_terraform    | - terraform.io/builtin/terraform is built in to Terraform
+      bdd_terraform    | - Reusing previous version of hashicorp/google from the dependency lock file
+      bdd_terraform    | - Using previously-installed hashicorp/google v3.89.0
+      bdd_terraform    |
+      bdd_terraform    | Terraform has been successfully initialized!
+      bdd_terraform    |
+      bdd_terraform    | You may now begin working with Terraform. Try running "terraform plan" to see
+      bdd_terraform    | any changes that are required for your infrastructure. All Terraform commands
+      bdd_terraform    | should now work.
+      bdd_terraform    |
+      bdd_terraform    | If you ever set or change modules or backend configuration for Terraform,
+      bdd_terraform    | rerun this command to reinitialize your working directory. If you forget, other
+      bdd_terraform    | commands will detect it and remind you to do so if necessary.
+      ```
+</details>
+
+<!--
+<details>
+    <summary>
+        Passo a passo para realizar a configuração necessária para a utilização do Kubernetes:
+    </summary>
+</detais>
+-->
