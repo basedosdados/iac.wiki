@@ -55,7 +55,7 @@ Logo abaixo está a estrutura do projeto em seu primeiro level, estão organizad
 
   3. Adicione a credencial do Terraform dentro do diretório `terraform`.
 
-  4. Note a existencia do arquivo `.env.example` dentro do diretório `terraform`. Faça uma cópia do mesmo para um novo arquivo de nome `.env`, substituindo os valores de acordo com o ambiente de desenvolvimento.
+  4. Note a existência do arquivo `.env.example` dentro do diretório `terraform`. Faça uma cópia do mesmo para um novo arquivo de nome `.env`, substituindo os valores de acordo com o ambiente de desenvolvimento.
 
       * Por padrão o ambiente da Base dos Dados carrega as seguintes configurações:
 

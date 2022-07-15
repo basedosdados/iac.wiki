@@ -6,7 +6,7 @@ Conteúdo:
 - [Como lidamos com este problema?](#como-lidamos-com-este-problema)
 - [Ferramentas utilizadas no projeto](#ferramentas-utilizadas-no-projeto)
   - [Terraform](#terraform)
-  - [Kubernetes](#kubernetes)
+  - [k8s](#k8s)
 
 ---
 
@@ -18,7 +18,7 @@ Através de práticas da cultura DevOps, otimizar a infraestrutura para que a di
 
 ## Qual problema enfrentamos?
 
-Acançar os objetivos utilizando os recursos dos provedores de serviços em nuvem de maneira organizada, eficiente e colaborativa.
+Alcançar os objetivos utilizando os recursos dos provedores de serviços em nuvem de maneira organizada, eficiente e colaborativa.
 
 ## Como lidamos com este problema?
 
@@ -38,10 +38,10 @@ Devido a gama de serviços disponíveis e flexibilidade dos mesmos, dentre os pr
 
 Através dela realizamos as alterações necessárias em nossa infraestrutura, como criar, deletar, atualizar e provisionar componentes dos provedores de serviços em nuvem.
 
-Em um analogia, o Terraform é a ferramenta que irá construir a nossa "casa" nos ambientes destes provedores. Em seus arquivos de configuração, declaramos a estrutura final dessa casa.
+Em um analogia, o Terraform é a ferramenta que irá construir a o condomínio de residências nos ambientes destes provedores. Em seus arquivos de configuração, declaramos a estrutura final dessa condomínio.
 
-### Kubernetes
+### k8s
 
-Também conhecido como **_k8s_**, podemos defini-lo como o sistema operacional da nuvem. Através dele realizamos a criação, modificão e remoção dos sistemas executados em nossa infraestrutura.
+Também conhecido como **_k8s_**, podemos defini-lo como o sistema operacional da nuvem. Através dele realizamos a criação, modificação e remoção dos sistemas executados em nossa infraestrutura.
 
-Ou seja, seguindo a analogia anterior, o Kubernetes é a ferramenta que irá construir os sistemas dentro da nossa casa criada anteriormente pelo Terraform.
+Ou seja, seguindo a analogia anterior, o k8s é a ferramenta que irá construir as casas deste condomínio, sendo cada casa uma aplicação ou conjunto de aplicações que utilizamos para desenvolvermos nossos produtos e ou apoio da equipe de colaboradores.
