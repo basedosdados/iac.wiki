@@ -18,7 +18,7 @@ Através de práticas da cultura DevOps, otimizar a infraestrutura para que a di
 
 ## Qual problema enfrentamos?
 
-
+Acançar os objetivos utilizando os recursos dos provedores de serviços em nuvem de maneira organizada, eficiente e colaborativa.
 
 ## Como lidamos com este problema?
 
