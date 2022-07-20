@@ -6,7 +6,7 @@ Conteúdo:
 - [Como lidamos com este problema?](#como-lidamos-com-este-problema)
 - [Ferramentas utilizadas no projeto](#ferramentas-utilizadas-no-projeto)
   - [Terraform](#terraform)
-  - [k8s](#k8s)
+  - [Kubernetes](#kubernetes)
 
 ---
 
@@ -40,8 +40,12 @@ Através dela realizamos as alterações necessárias em nossa infraestrutura, c
 
 Em um analogia, o Terraform é a ferramenta que irá construir a o condomínio de residências nos ambientes destes provedores. Em seus arquivos de configuração, declaramos a estrutura final dessa condomínio.
 
-### k8s
+### Kubernetes
 
-Também conhecido como **_k8s_**, podemos defini-lo como o sistema operacional da nuvem. Através dele realizamos a criação, modificação e remoção dos sistemas executados em nossa infraestrutura.
+Também conhecido como **_k8s_**, popularmentes definido como o sistema operacional da nuvem. Abstração de toda a infraestrutura de serviços em nuvem, como containers, volumes, imagens, etc.
+
+Como orquestrador de container, o _k8s_ é capaz de gerenciá-los de forma extremamente performática e escalável aplicações baseadas em containers. Realizando o balanceamento de carga entre os nós, garantindo a disponibilidade e acessibilidade dos serviços.
+
+Outro fator fundamental do _k8s_ é o conceito de "estado desejado", onde, através de arquivos de configuração, declaramos o dos componentes.
 
 Ou seja, seguindo a analogia anterior, o k8s é a ferramenta que irá construir as casas deste condomínio, sendo cada casa uma aplicação ou conjunto de aplicações que utilizamos para desenvolvermos nossos produtos e ou apoio da equipe de colaboradores.
