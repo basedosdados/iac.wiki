@@ -4,6 +4,8 @@ Conteúdo:
 - [Requisitos](#requisitos)
 - [Estrutura do Projeto](#estrutura-do-projeto)
 - [Procedimentos](#procedimentos)
+  - [Terraform](#terraform)
+  - [Kubernetes](#kubernetes)
 
 ---
 
@@ -36,26 +38,16 @@ Logo abaixo está a estrutura do projeto em seu primeiro level, estão organizad
 
 ## Procedimentos
 
+### Terraform
+
 <details>
-    <summary>
-        Passo a passo para realizar a configuração necessária para a utilização do Terraform:
-    </summary>
+  <summary>
+    Passo a passo para realizar a configuração necessária para a utilização do Terraform:
+  </summary>
 
-  1. Clone o repositório:
+  1. Adicione a credencial do Terraform dentro do diretório `terraform`.
 
-      ```bash
-      git clone https://github.com/basedosdados/iac.git
-      ```
-
-  2. Navegue para o diretório do projeto:
-
-      ```bash
-      cd iac
-      ```
-
-  3. Adicione a credencial do Terraform dentro do diretório `terraform`.
-
-  4. Note a existência do arquivo `.env.example` dentro do diretório `terraform`. Faça uma cópia do mesmo para um novo arquivo de nome `.env`, substituindo os valores de acordo com o ambiente de desenvolvimento.
+  2. Note a existência do arquivo `.env.example` dentro do diretório `terraform`. Faça uma cópia do mesmo para um novo arquivo de nome `.env`, substituindo os valores de acordo com o ambiente de desenvolvimento.
 
       * Por padrão o ambiente da Base dos Dados carrega as seguintes configurações:
 
@@ -67,7 +59,7 @@ Logo abaixo está a estrutura do projeto em seu primeiro level, estão organizad
 
       No caso do desenvolvimento local é criado um container docker que faz uso do arquivo `.env`, baseado na imagem do Terraform. Assim não existe a necessidade de configurar o Terraform em seu ambiente local e controlamos a versão utilizada.
 
-  5. Execute `make docker-up` para criar o container docker e validar as configurações.
+  3. Execute `make docker-up` para criar o container docker e validar as configurações.
 
       O alias em questão executa o comando `docker-compose up`.
 
@@ -97,10 +89,6 @@ Logo abaixo está a estrutura do projeto em seu primeiro level, estão organizad
       ```
 </details>
 
-<!--
-<details>
-    <summary>
-        Passo a passo para realizar a configuração necessária para a utilização do Kubernetes:
-    </summary>
-</detais>
--->
+### Kubernetes
+
+Para interagir com o cluster k8s em questão, além das permissões necessárias, é necessário ter o kubectl instalado. Siga os passos conforme a [documentação oficial do Google](https://cloud.google.com/kubernetes-engine/docs/how-to/cluster-access-for-kubectl#gcloud).
