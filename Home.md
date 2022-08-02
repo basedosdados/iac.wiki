@@ -5,6 +5,7 @@ Conteúdo:
 - [Qual problema enfrentamos?](#qual-problema-enfrentamos)
 - [Como lidamos com este problema?](#como-lidamos-com-este-problema)
 - [Ferramentas utilizadas no projeto](#ferramentas-utilizadas-no-projeto)
+  - [GitHub Actions](#github-actions)
   - [Terraform](#terraform)
   - [Kubernetes](#kubernetes)
 
@@ -31,6 +32,10 @@ Somos um projeto 100% _cloud first_, ou seja, todos os nossos produtos são dese
 Devido a gama de serviços disponíveis e flexibilidade dos mesmos, dentre os provedores, somos capazes de alterar, escalar e desativar facilmente algum componente e ou projeto.
 
 ## Ferramentas utilizadas no projeto
+
+### GitHub Actions
+
+Ferramenta responsável pelas automações nas etapas de validação, verificação ou construção. Consulte mais detalhes na [documentação oficial](https://docs.github.com/pt/actions).
 
 ### Terraform
 
