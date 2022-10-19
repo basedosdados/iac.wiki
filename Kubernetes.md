@@ -11,11 +11,9 @@ Os princípios do Kubernetes são:
 * **Controladores**: Possuem a responsabilidade de gerenciar o estado do serviço, garantindo que o mesmo esteja em um estado desejado.
 * **API**: Interface de comunicação entre o cliente e o serviço. _k8s_ proporciona uma API RESTful das coleções de objetos que podemos utilizar para gerenciar os serviços.
 
-## Um olhar mais profundo sobre _k8s_ API
+## Um olhar sobre _k8s_ API
 
-Nos bastidores, você descobrirá que eles são uma coleção de objetos de API. A única maneira de interagir com o cluster.
-
-Os dados são serializados em JSON e persistidos no armazenamento de dados do cluster.
+Nos bastidores, você descobrirá que eles são uma coleção de objetos de API. A única maneira de interagir com o cluster. Os dados são serializados em JSON e persistidos no armazenamento de dados do cluster.
 
 Esses objetos são primitivos que representam o estado do sistema. Permitem que você gerencie o estado do sistema, tanto declarativo como imperativo.
 
@@ -37,11 +35,36 @@ Nos permite definir um número de pods que serão criados, o seu trabalho é gar
 
 Caso algum pode fique fora do controle, ou seja, seu estado não seja o esperado, o ReplicaSet irá criar novos pods para substituir os que ficaram fora do controle.
 
+Ao realizar o deploy de uma aplicação no cluster, você geralmente não criará conjuntos de réplicas diretamente, você criará um conjunto de Deployments.
+
+Na criação de um Deployment, você pode definir um número de replicas que será criado.
+
+##### Deployment
+
+O deployment gerencia o estado do ReplicaSet, então, coisas como qual imagem será utilizada, o número de pods, o número de replicas, etc.
+
+Mais interessante é que o deployment gerencia a transição entre os estados do ReplicaSet. Um exemplo prático é a atualização da versão de uma aplicação.
 
 #### Services
 
-Proporcionam um ponto de acesso persistente a um ou mais pods.
+Responsáveis por proporcionar persistência para todos os objetos efêmeros. Abstração de rede para o acesso aos pods, o k8s aloca um IP e DNS para a aplicação com uma atualização dinâmica baseada no ciclo de vida do pod.
+
+Também provém o balanceamento de carga para os pods, conforme a escalabilidade dos mesmos.
 
 #### Storage
 
-Obviamente os dados precisam ser persistidos.
+##### Volumes
+
+##### Persistent Volume
+
+##### Persistent Volume Claims
+
+## Um olhar sobre _k8s_ Architecture
+
+### Control Plane Node
+
+Também conhecido como master node é o responsável por implementar as principais funções de controle de um cluster. Ele coordena as operações, monitoramento e é o acesso primário para a administração do cluster.
+
+### Worker Node
+
+Onde as aplicações (pods) são executadas, responsável por gerenciar os pods e seus containers. Cada nó contribui para a capacidade computacional do cluster, o cluster geralmente é composto por dois ou mais nós.
