@@ -10,4 +10,5 @@
   * [Terraform](https://github.com/basedosdados/iac/wiki/Development#terraform)
   * [Kubernetes](https://github.com/basedosdados/iac/wiki/Development#kubernetes)
 * Ferramentas
+  * [Passbolt](https://github.com/basedosdados/iac/wiki/passbolt)
   * [Kubernetes](https://github.com/basedosdados/iac/wiki/Kubernetes)
