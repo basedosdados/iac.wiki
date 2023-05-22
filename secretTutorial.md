@@ -54,7 +54,7 @@ kubeseal -f secret_01.yaml -w secret_01-sealed.yaml -o yaml
 Para este passo, basta rodar:
 
 ```bash
-kubectl apply -f secret_01-sealed.yaml
+kubectl apply -f secret-01_sealed.yaml
 ```
 
 
