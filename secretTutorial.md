@@ -46,7 +46,7 @@ Use o novo código gerado pelo passo 3 para substituir os valores no template.
 Para este passo, basta rodar*:
 
 ```bash
-kubeseal -f secret_01.yaml -w `secret_01-sealed.yaml` -o yaml
+kubeseal -f secret_01.yaml -w secret_01-sealed.yaml -o yaml
 ```
 
 5. Subir alterações no Agent
