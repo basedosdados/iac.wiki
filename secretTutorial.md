@@ -15,7 +15,7 @@ Onde secret_code é o valor codificado que aparece no Lens.
 
 2. Criar um arquivo `secret_0X.yaml`
 
-Este arquivo servirá de base para a criação do arquivo criptografado que vamos subir para o agente. Este arquivo não deve ser commitado. O valor de X depende do secret que você quer substituimr. Por exemplo, se o arquivo a ser substituido chama-se `secret-01_sealed.yaml`, então o arquivo temporário que servirá de base para criptografia será chamado `secret_01.yaml`.
+Este arquivo servirá de base para a criação do arquivo criptografado que vamos subir para o agente. Este arquivo não deve ser commitado. O valor de X depende do secret que você quer substituir. Por exemplo, se o arquivo a ser substituido chama-se `secret-01_sealed.yaml`, então o arquivo temporário que servirá de base para criptografia será chamado `secret_01.yaml`.
 
 O arquivo temporário deve seguir um template similar ao seguinte (ver mais detalhes em [documentação](https://kubernetes.io/docs/concepts/configuration/secret/) ):
 
