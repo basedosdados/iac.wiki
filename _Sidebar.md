@@ -6,5 +6,6 @@
     * [infracost.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#infracost)
     * [cd-terraform.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#continuous-deployment-terraform)
     * [ci-terraform.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#continuous-integration-terraform)
+  * [Grafana](https://github.com/basedosdados/iac/wiki/Grafana)
   * [Passbolt](https://github.com/basedosdados/iac/wiki/passbolt)
   * [SealedSecrets](https://github.com/basedosdados/iac/wiki/SealedSecrets)
