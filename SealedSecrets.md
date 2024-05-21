@@ -1,4 +1,6 @@
-### Mudando secret 
+## Via [Lens](https://github.com/lensapp/lens)
+
+### Mudando secrets
 
 Para mudar o secret de um Agente do Kubernetes é preciso seguir os seguintes passos:
 
@@ -11,13 +13,9 @@ cd utils
 python main.py double-decode-base64 [secret_code]
 ```
 
-Onde secret_code é o valor codificado que aparece no Lens.
-
 2. Criar um arquivo `secret_0X.yaml`
 
-Este arquivo servirá de base para a criação do arquivo criptografado que vamos subir para o agente. Este arquivo não deve ser commitado. O valor de X depende do secret que você quer substituir. Por exemplo, se o arquivo a ser substituido chama-se `secret-01_sealed.yaml`, então o arquivo temporário que servirá de base para criptografia será chamado `secret_01.yaml`.
-
-O arquivo temporário deve seguir um template similar ao seguinte (ver mais detalhes em [documentação](https://kubernetes.io/docs/concepts/configuration/secret/) ):
+Este arquivo servirá de base para a criação do arquivo criptografado que vamos subir para o agente. Este arquivo não deve ser commitado. O valor de X depende do secret que você quer substituir. Por exemplo, se o arquivo a ser substituido chama-se `secret-01_sealed.yaml`, então o arquivo temporário que servirá de base para criptografia será chamado `secret_01.yaml`. O arquivo temporário deve seguir um template similar ao seguinte (ver mais detalhes na [documentação](https://kubernetes.io/docs/concepts/configuration/secret/)):
 
 ```
 apiVersion: v1
@@ -31,7 +29,7 @@ data:
   BASEDOSDADOS_CREDENTIALS_STAGING: XXXX
 ```
 
-3. Edita valor do secret em `secret_0X.yaml`
+3. Editar o valor do secret em `secret_0X.yaml`
 
 Para edição do valor do secret siga os seguintes passos:
 
@@ -41,21 +39,18 @@ Para edição do valor do secret siga os seguintes passos:
 
 Use o novo código gerado pelo passo 3 para substituir os valores no template.
 
-4. Criptografar novo secret
-
-Para este passo, basta rodar*:
+4. Criptografar novo secret via [kubeseal](https://github.com/bitnami-labs/sealed-secrets#installation)
 
 ```bash
 kubeseal -f secret_01.yaml -w secret-01_sealed.yaml -o yaml
 ```
 
-5. Subir alterações no Agent
-
-Para este passo, basta rodar:
+5. Subir alterações no kubernetes
 
 ```bash
 kubectl apply -f secret-01_sealed.yaml
 ```
 
+## Via `kubectl`
 
-* Para este passo, é preciso instalar o kubeseal, ver orientações [aqui](https://github.com/bitnami-labs/sealed-secrets#installation)
+...
