@@ -7,3 +7,4 @@
     * [cd-terraform.yaml](https://github.com/basedosdados/iac/wiki/Architecture_GitHub_Actions#continuous-deployment-terraform)
     * [ci-terraform.yaml](https://github.com/basedosdados/iac/wiki/Architecture_GitHub_Actions#continuous-integration-terraform)
   * [Passbolt](https://github.com/basedosdados/iac/wiki/passbolt)
+  * [SealedSecrets](https://github.com/basedosdados/iac/wiki/SealedSecrets)
