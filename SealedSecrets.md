@@ -1,6 +1,6 @@
 ## Via [Lens](https://github.com/lensapp/lens)
 
-### Mudando secrets
+### Atualizando secrets
 
 Para mudar o secret de um Agente do Kubernetes é preciso seguir os seguintes passos:
 
@@ -53,4 +53,41 @@ kubectl apply -f secret-01_sealed.yaml
 
 ## Via `kubectl`
 
-...
+### Visualizando secrets
+
+`kubectl get secret <secret-name> -o json | jq '.data | map_values(@base64d)'`
+
+### Atualizando secrets
+
+Supondo que tenha os seguintes segredos em `new-secrets.yaml`
+
+```yaml
+apiVersion: bitnami.com/v1alpha1
+kind: Secret
+metadata:
+  creationTimestamp:
+  name: my-name
+  namespace: my-namespace
+data:
+  MOVIE_A: KUNG_FU_MANGA
+  MOVIE_B: DESPICABLE_ME
+```
+
+Transforme em base64
+
+```bash
+cat new-secrets.yaml |  yq -y '.data |= map_values(@base64)' > new-encoded-secrets.yaml
+```
+
+Sele e valide via [kubeseal](https://github.com/bitnami-labs/sealed-secrets#installation)
+
+```bash
+kubeseal --format yaml < new-encoded-secrets.yaml > new-sealed-secrets.yaml
+cat new-sealed-secrets.yaml | kubeseal --validate
+```
+
+Aplique as alterações
+
+```bash
+kubectl apply -f new-sealed-secrets.yaml
+```
