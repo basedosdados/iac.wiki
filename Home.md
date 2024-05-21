@@ -1,13 +1,4 @@
-Boas vindas! Aqui nesta documentação você encontrará mais detalhes sobre o objetivo, problema e solução relacionados à infraestrutura de tecnologia da informação da Base dos Dados.
-
-Conteúdo:
-- [Objetivo](#objetivo)
-- [Qual problema enfrentamos?](#qual-problema-enfrentamos)
-- [Como lidamos com este problema?](#como-lidamos-com-este-problema)
-- [Ferramentas utilizadas no projeto](#ferramentas-utilizadas-no-projeto)
-  - [GitHub Actions](#github-actions)
-  - [Terraform](#terraform)
-  - [Kubernetes](#kubernetes)
+Bem vindo!! Nesta documentação você encontrará mais detalhes sobre o objetivo, problema e solução relacionados à infraestrutura de tecnologia da informação da Base dos Dados.
 
 ---
 
