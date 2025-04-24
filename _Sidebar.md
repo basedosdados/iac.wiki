@@ -3,9 +3,9 @@
   * [Terraform](https://github.com/basedosdados/iac/wiki/Desenvolvimento#terraform)
   * [Kubernetes](https://github.com/basedosdados/iac/wiki/Desenvolvimento#kubernetes)
   * GitHub Actions
-    * [infracost.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#infracost)
     * [cd-terraform.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#continuous-deployment-terraform)
     * [ci-terraform.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#continuous-integration-terraform)
+    * [infracost.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#infracost)
   * [Grafana](https://github.com/basedosdados/iac/wiki/Grafana)
   * [Passbolt](https://github.com/basedosdados/iac/wiki/passbolt)
   * [SealedSecrets](https://github.com/basedosdados/iac/wiki/SealedSecrets)
