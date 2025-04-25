@@ -8,4 +8,4 @@
     * [infracost.yaml](https://github.com/basedosdados/iac/wiki/Github-Actions#infracost)
   * [Grafana](https://github.com/basedosdados/iac/wiki/Grafana)
   * [Passbolt](https://github.com/basedosdados/iac/wiki/passbolt)
-  * [SealedSecrets](https://github.com/basedosdados/iac/wiki/SealedSecrets)
+  * [Sealed Secrets](https://github.com/basedosdados/iac/wiki/Sealed-Secrets)
