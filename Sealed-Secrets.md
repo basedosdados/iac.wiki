@@ -66,3 +66,6 @@ kubectl apply -f secret-02_sealed.yaml
 No CloudShell utilize o GET YAML para poder ter os valores disponíveis no terminal. Copie o valor da secret que foi modificada e use o seguinte comando para verificar se está correto:  
 `echo <secret_value> | base64 -d`
 - O retorno será o valor decodado de base64. Compare e valide e caso não esteja correto, repita o passo 6 e atualize novamente o pod.
+
+#### 7. Pull Request
+Faça o merge do arquivo final (no caso do exemplo usado acima, seria **somente o arquivo: `secret-02_sealed.yaml`**) para a main através de um Pull Request. Deve-se manter o repositrório atualizado e ter o histórico das modificações.
