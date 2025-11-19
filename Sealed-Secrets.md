@@ -19,14 +19,14 @@ Valor codificado (base64): c2hhYmxhdXppbg==
 
 ---
 
-### **2. Criação do arquivo `secret_0X.yaml`**
+### **2. Criação do arquivo `secret-0X.yaml`**
 
 Crie um novo arquivo temporário com as Secrets codificadas.
 
 - Localize a pasta do ambiente onde deseja modificar a Secret.  
   **Exemplo:** `k8s/website/django/development`
 
-- Se o arquivo existente for `secret-01_sealed.yaml`, nomeie o novo arquivo como `secret_01.yaml`.
+- Se o arquivo existente for `secret-01_sealed.yaml`, nomeie o novo arquivo como `secret-01.yaml`.
 
 **Template de exemplo:**
 ```yaml
@@ -55,7 +55,7 @@ data:
    ```
 3. Execute o comando:
    ```bash
-   kubeseal --format yaml < secret_01.yaml > new-sealed-secrets.yaml
+   kubeseal --format yaml < secret-01.yaml > new-sealed-secrets.yaml
    ```
 
 > Aguarde até o terminal finalizar a execução.  
