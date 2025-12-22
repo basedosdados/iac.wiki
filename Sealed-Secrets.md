@@ -1,3 +1,65 @@
+## Pré-configuração do Ambiente (IAC)
+
+Antes de executar os passos anteriores, é necessário configurar o acesso ao **Google Cloud e Kubernetes**.
+
+### **1. Instalar o Google Cloud CLI**
+
+Siga a [documentação oficial](https://docs.cloud.google.com/sdk/docs/install?hl=pt-br)  
+ou execute:
+
+```bash
+curl -O https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-linux-x86_64.tar.gz
+tar -xf google-cloud-cli-linux-x86_64.tar.gz
+./google-cloud-sdk/install.sh
+```
+
+> Após a instalação, **abra um novo terminal**.
+
+---
+
+### **2. Autenticação e configuração**
+
+> No WSL, o navegador pode não abrir automaticamente. Copie e cole o link exibido no terminal em seu navegador para concluir a autenticação.
+
+```bash
+gcloud auth login
+gcloud config set project basedosdados-dev
+```
+
+---
+
+### **3. Instalar e validar dependências**
+
+```bash
+gcloud components install kubectl
+kubectl version --client
+```
+
+#### Plugin GKE
+Verifique o plugin do GKE:
+```bash
+gke-gcloud-auth-plugin --version
+```
+
+Se o comando não existir:
+```bash
+gcloud components install gke-gcloud-auth-plugin
+gke-gcloud-auth-plugin --version
+```
+
+---
+
+### **4. Conectar ao cluster**
+
+```bash
+gcloud container clusters get-credentials basedosdados-dev-gke --location=us-central1-c
+```
+```
+kubectl get namespaces
+```
+
+> Se listar os namespaces corretamente, a configuração está concluída.
+
 ## Atualização e Criação de Secrets
 
 ### Via `kubectl`
@@ -121,64 +183,5 @@ secret-02_sealed.yaml
 
 > Mantenha o repositório sempre atualizado — isso garante o histórico de alterações e facilita auditorias futuras.
 
----
 
-## Pré-configuração do Ambiente (IAC)
 
-Antes de executar os passos anteriores, é necessário configurar o acesso ao **Google Cloud e Kubernetes**.
-
-### **1. Instalar o Google Cloud CLI**
-
-Siga a [documentação oficial](https://docs.cloud.google.com/sdk/docs/install?hl=pt-br)  
-ou execute:
-
-```bash
-curl -O https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-linux-x86_64.tar.gz
-tar -xf google-cloud-cli-linux-x86_64.tar.gz
-./google-cloud-sdk/install.sh
-```
-
-> Após a instalação, **abra um novo terminal**.
-
----
-
-### **2. Autenticação e configuração**
-
-> No WSL, o navegador pode não abrir automaticamente. Copie e cole o link exibido no terminal em seu navegador para concluir a autenticação.
-
-```bash
-gcloud auth login
-gcloud config set project basedosdados-dev
-```
-
----
-
-### **3. Instalar e validar dependências**
-
-```bash
-gcloud components install kubectl
-kubectl version --client
-```
-
-#### Plugin GKE
-Verifique o plugin do GKE:
-```bash
-gke-gcloud-auth-plugin --version
-```
-
-Se o comando não existir:
-```bash
-gcloud components install gke-gcloud-auth-plugin
-gke-gcloud-auth-plugin --version
-```
-
----
-
-### **4. Conectar ao cluster**
-
-```bash
-gcloud container clusters get-credentials basedosdados-dev-gke --location=us-central1-c
-kubectl get namespaces
-```
-
-> Se listar os namespaces corretamente, a configuração está concluída.
