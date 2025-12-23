@@ -1,7 +1,7 @@
 # Index
 
-- [Pré-configuração do Ambiente](#pre-configuracao-do-ambiente-iac)
-- [Atualização e Criação de Secrets](#atualizacao-e-criacao-de-secrets)
+- [Pré-configuração do Ambiente](#pré-configuração-do-ambiente-iac)
+- [Atualização e Criação de Secrets](#atualização-e-criação-de-secrets)
 
 ## Pré-configuração do Ambiente (IAC)
 
