@@ -1,3 +1,8 @@
+# Index
+
+- [Pré-configuração do Ambiente](pré-configuração-do-ambiente-iac)
+- [Atualização e Criação de Secrets](atualização-e-criação-de-secrets)
+
 ## Pré-configuração do Ambiente (IAC)
 
 Antes de executar os passos anteriores, é necessário configurar o acesso ao **Google Cloud e Kubernetes**.
