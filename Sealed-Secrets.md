@@ -14,10 +14,13 @@ ou execute:
 
 ```bash
 curl -O https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-cli-linux-x86_64.tar.gz
+```
+```bash
 tar -xf google-cloud-cli-linux-x86_64.tar.gz
+```
+```bash
 ./google-cloud-sdk/install.sh
 ```
-
 > Após a instalação, **abra um novo terminal**.
 
 ---
