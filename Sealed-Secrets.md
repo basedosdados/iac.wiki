@@ -31,7 +31,6 @@ tar -xf google-cloud-cli-linux-x86_64.tar.gz
 
 ```bash
 gcloud auth login
-gcloud config set project basedosdados-dev
 ```
 ```bash
 gcloud config set project basedosdados-dev
