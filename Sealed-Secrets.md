@@ -41,9 +41,10 @@ gcloud config set project basedosdados-dev
 
 ```bash
 gcloud components install kubectl
+```
+```bash
 kubectl version --client
 ```
-
 #### Plugin GKE
 Verifique o plugin do GKE:
 ```bash
@@ -53,9 +54,10 @@ gke-gcloud-auth-plugin --version
 Se o comando não existir:
 ```bash
 gcloud components install gke-gcloud-auth-plugin
+```
+```bash
 gke-gcloud-auth-plugin --version
 ```
-
 ---
 
 ### **4. Conectar ao cluster**
