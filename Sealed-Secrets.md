@@ -33,7 +33,9 @@ tar -xf google-cloud-cli-linux-x86_64.tar.gz
 gcloud auth login
 gcloud config set project basedosdados-dev
 ```
-
+```bash
+gcloud config set project basedosdados-dev
+```
 ---
 
 ### **3. Instalar e validar dependências**
